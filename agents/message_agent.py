@@ -7,7 +7,8 @@ from google.genai import types
 
 load_dotenv()
 
-API_KEY = os.getenv("GEMINI_API_KEY")
+import streamlit as st
+API_KEY = os.getenv("GEMINI_API_KEY") or st.secrets.get("GEMINI_API_KEY")
 
 if not API_KEY:
     raise ValueError("GEMINI_API_KEY is missing in .env")
