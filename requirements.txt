@@ -1,0 +1,9 @@
+streamlit
+langgraph
+langchain-google-genai
+google-genai
+python-dotenv
+pandas
+requests
+plotly
+scikit-learn
